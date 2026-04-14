@@ -25,3 +25,6 @@ Visualizations
 
 Conclusion
 Netflix content is heavily dominated by movies and shows strong growth after 2016, with the US being the leading contributor.
+
+Author
+Likhitha Divvela
